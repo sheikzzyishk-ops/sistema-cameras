@@ -1,0 +1,18 @@
+{
+  "name": "central-privada-cameras",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "cookie": "^0.6.0",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
